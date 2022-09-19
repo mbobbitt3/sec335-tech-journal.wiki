@@ -5,4 +5,4 @@ For deliverable 3 I wrote a script that took 2 parameters, ip prefix and dns ser
 Deliverable 4 had me push my changes to github.<br/>
 Deliverable 5 had me use the ```Pn``` flag for ```nmap``` which skips host discovery ```-oG``` for greppable output, ```-p53``` to scan port 53, and ```--open``` to only show open ports. I then used ```awk``` to print the ip column and ```uniq``` to only show unique values.<br/>
 Deliverable 6 had me use the ```-sL``` flag for ```nmap``` which lists hosts to target I gave it a target range, and then used the ```--dns-servers``` flag to give it a dns server to use. I then used ```awk``` to check if the line length was greater than 35.<br/>
-Deliverable 7 I did the ``dig``` commands, and then used the repeated regex search ```[0-9]{1,3}\.``` to find all the IPs and then used ```awk``` to print out associated columns.
+Deliverable 7 I did the ```dig``` commands, and then used the repeated regex search ```[0-9]{1,3}\.``` to find all the IPs and then used ```awk``` to print out associated columns.
