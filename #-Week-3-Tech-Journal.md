@@ -9,3 +9,8 @@ Deliverable 7 I did the ```dig``` commands, and then used the repeated regex sea
 
 # Assignment 3.1 DNS Powershell
 In this assignment I wrote a powerhsell script to enumerate dns servers associated with an ip range and dns server. I used the ```$lookup=(Resolve-DnsName -DnsOnly "$prefix.$i" -Server $dns -ErrorAction Ignore).NameHost``` command which I had not seen before. I found this lab not to be too challenging and did not struggle immensely with anything. 
+
+# Assignment 3.2 DNS uses both UDP and TCP
+for the first deliverable I used the ```nslookup``` command along with wireshark to observe that dns works on UDP port 53.<br/>
+for the second deliverable I used the ```nslookup``` command with the ```-vc``` flag and then saw in wireshark this made a query using TCP 53 instead of UDP. <br/>
+for the final deliverable of this lab I used the ```dig``` commands from last time to observe a TCP zone transfer in Wireshark. 
