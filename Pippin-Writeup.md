@@ -1,0 +1,6 @@
+# Process
+During this lab we used nmap to scan for open ports and services, then did some research to find vulnerabilities for these services. We found SSH was open and Apache was running as well as an FTP server. We sent a php backdoor to the file transfeer server were able to get the ```/etc/passwd``` file from the machine and found a user with a security misconfiguration. We were able to grab the Local Settings file from the FTP server to grab the SQL database password as well as the password for Peregrin.took user. We login to the Peregrine user and then login to mysql and use the password from Local Settings on the FTP server to login to the SQL root database. After that we got the hash for the root user password and used hashcat to break it then get the root flag. 
+
+
+# reflection
+I found this lab to be pretty straightforward and in line with what we have done in other labs. The hardest part was formatting the hashes for hashcat to use. I think this whole issue could've been solved by not having the Local Settings file be viewable from the public with no credentials and properly securing the FTP server. 
