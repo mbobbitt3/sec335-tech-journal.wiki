@@ -1,0 +1,3 @@
+# documentation
+
+For this lab I used the ```find``` command with flags to find world writable files. I created a world writable file and searched for it using ```find / -perm -u+s` -type f``` to to search for world writable files. I used this command on all the world writable search problems. The only difference was the last one which is added the ```! -path `/sys/*` ``` to exclude certain directories.
